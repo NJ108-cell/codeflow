@@ -1,21 +1,43 @@
-<div align="center">
-
 # CodeFlow
 
-### Visualize Your Codebase Architecture in Seconds
+[![Stars](https://img.shields.io/github/stars/NJ108-cell/codeflow?style=flat-square)](https://github.com/NJ108-cell/codeflow/stargazers) [![Last commit](https://img.shields.io/github/last-commit/NJ108-cell/codeflow?style=flat-square&branch=main)](https://github.com/NJ108-cell/codeflow/commits/main) [![Primary language](https://img.shields.io/github/languages/top/NJ108-cell/codeflow?style=flat-square)](https://github.com/NJ108-cell/codeflow)
 
-**Zero setup. No installation. Just paste a GitHub URL.**
+**Project dashboard:** [Repository](https://github.com/NJ108-cell/codeflow) · [Issues](https://github.com/NJ108-cell/codeflow/issues) · [Commits](https://github.com/NJ108-cell/codeflow/commits/main) · [Releases](https://github.com/NJ108-cell/codeflow/releases) · [Live app](https://codeflow-five.vercel.app/)
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](http://makeapullrequest.com)
+[Overview](#overview) · [Features](#features) · [Technology stack](#technology-stack) · [Getting started](#getting-started) · [Usage](#usage) · [Contributing](#contributing) · [Detailed documentation](#detailed-documentation)
 
-[**Try it Now**](https://codeflow-five.vercel.app/) · [Report Bug](https://github.com/braedonsaunders/codeflow/issues) · [Request Feature](https://github.com/braedonsaunders/codeflow/issues)
+## Overview
 
-<img src="./screenshot.png" alt="CodeFlow Screenshot" width="100%"/>
+CodeFlow turns a GitHub repository URL into an interactive map of its files and relationships.  
+It helps users inspect dependencies and understand which areas may be affected by a change.  
+The README documents browser-based use, self-hosting, and additional analysis features.  
 
-</div>
+## Features
 
----
+- Visualize repository structure and file dependencies.
+- Explore potential change impact and code ownership.
+- Run the browser tool without installing a client application.
+
+## Technology stack
+
+- **Languages / implementation:** HTML, JavaScript.
+- **Frameworks and services:** Refer to the detailed project documentation; no additional dependencies are asserted here.
+
+## Getting started
+
+Use the online project or follow the self-hosting instructions in the detailed documentation below.
+
+## Usage
+
+Paste a GitHub repository URL into the online tool, or run the self-hosted copy using the project instructions.
+
+## Contributing
+
+1. Open an issue describing the proposed change or problem.
+2. Submit focused changes with a clear description and verification notes.
+3. Keep configuration and credentials out of commits.
+
+## Detailed documentation
 
 ## CodeFlow Card
 
