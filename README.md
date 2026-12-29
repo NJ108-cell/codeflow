@@ -4,7 +4,14 @@
 
 **Project dashboard:** [Repository](https://github.com/NJ108-cell/codeflow) · [Issues](https://github.com/NJ108-cell/codeflow/issues) · [Commits](https://github.com/NJ108-cell/codeflow/commits/main) · [Releases](https://github.com/NJ108-cell/codeflow/releases) · [Live app](https://codeflow-five.vercel.app/)
 
-[Overview](#overview) · [Features](#features) · [Technology stack](#technology-stack) · [Getting started](#getting-started) · [Usage](#usage) · [Contributing](#contributing) · [Detailed documentation](#detailed-documentation)
+<table><tr><td><strong>CODEBASE TOPOLOGY / CHANGE IMPACT</strong><br>Turn a GitHub repository into an interactive architecture map and trace what a change may affect.</td></tr><tr><td><code>REPOSITORY</code> → <code>DEPENDENCY GRAPH</code> → <code>BLAST RADIUS</code></td></tr></table>
+
+<details><summary>Open the architecture-map index</summary>
+
+[Graph features](#features) · [Privacy](#privacy-first) · [Quick start](#quick-start)
+
+</details>
+
 
 ## Overview
 
